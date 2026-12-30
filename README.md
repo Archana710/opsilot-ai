@@ -63,6 +63,7 @@ The project combines machine learning, workflow orchestration, monitoring, and a
 ---
 
 🏗️ System Architecture
+
              ┌─────────────────────────┐
              │   Demo Application      │
              │   FastAPI + Metrics     │
@@ -122,6 +123,7 @@ Containerization	Docker, Docker Compose
 Frontend	React, TypeScript, Vite
 Testing	Pytest, HTTPX
 Version Control	Git, GitHub
+
 📁 Project Structure
 opspilot-ai/
 ├── .github/
