@@ -258,7 +258,7 @@ OpsPilot AI is a prototype, not a production-ready autonomous operations platfor
 - Keep credentials and .env files out of Git.
 - Record incident decisions and remediation outcomes.
 - Add persistent storage, authentication, authorization, and audit logging before production use.
-🛣️ Roadmap
+  🛣️ Roadmap
 - [] Define project architecture and repository structure.
 - [ ] Build the fault-injectable demo service.
 - [ ] Configure Prometheus metrics collection.
